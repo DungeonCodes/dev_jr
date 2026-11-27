@@ -1,0 +1,17 @@
+{
+  "track_id": "career-junior-developer-curso-em-video-javascript",
+  "parent_track_id": "career-junior-developer",
+  "name": "Laboratório do Curso em Vídeo JavaScript",
+  "objective": "Praticar JavaScript puro acompanhando a sequência oficial de Gustavo Guanabara.",
+  "status": "active",
+  "allowed_write": ["tracks/career/junior-developer/courses/curso-em-video-javascript/**"],
+  "owned_paths": ["tracks/career/junior-developer/courses/curso-em-video-javascript/**"],
+  "shared_read": ["AGENTS.md", "README.md", "learning/README.md", "docs/exercises.md", "docs/pedagogy/**", "scripts/**", "tracks/career/junior-developer/TRACK.json"],
+  "forbidden_write": ["tracks/university/**", "training/**", "learning/**", "references/**", "progress/**", "simulations/**"],
+  "dependencies": ["Node.js", "npm", "Vitest da raiz", "jsdom local ao curso"],
+  "validation_commands": [
+    "npm --prefix tracks/career/junior-developer/courses/curso-em-video-javascript run test:infra",
+    "npm --prefix tracks/career/junior-developer/courses/curso-em-video-javascript run test:list",
+    "git show origin/main:scripts/check-track-scope.mjs | node --input-type=module - --track career-junior-developer-curso-em-video-javascript"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "dev-jr-curso-em-video-javascript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-course.js",
+    "test:infra": "vitest run infrastructure",
+    "test:list": "vitest list"
+  },
+  "devDependencies": {
+    "jsdom": "29.1.1"
+  }
+}
